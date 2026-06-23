@@ -1,0 +1,6 @@
+venv/
+chroma_db/
+simple-springboot-app/
+__pycache__/
+*.pyc
+.DS_Store
