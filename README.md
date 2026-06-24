@@ -95,10 +95,9 @@ Answer Generation
 
 ---
 
-## 📂 Project Structure
+## 📁 Project Structure
 
-repository-aware-ai-assistant/
-
+```text
 repository-aware-ai-assistant/
 │
 ├── app.py
@@ -115,8 +114,7 @@ repository-aware-ai-assistant/
 │
 ├── README.md
 └── .gitignore
----
-
+```
 ## 🚀 Getting Started
 
 ### Clone Repository
