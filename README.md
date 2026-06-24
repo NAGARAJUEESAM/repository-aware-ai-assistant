@@ -99,20 +99,22 @@ Answer Generation
 
 repository-aware-ai-assistant/
 
+repository-aware-ai-assistant/
+│
 ├── app.py
-
+│
 ├── scripts/
-
-│ ├── index_repo.py
-
-│ ├── chat_repo.py
-
-│ └── impact_analysis.py
-
+│   ├── index_repo.py
+│   ├── chat_repo.py
+│   └── impact_analysis.py
+│
+├── screenshots/
+│   ├── repo-chat.png
+│   ├── impact-analysis.png
+│   └── semantic-search.png
+│
 ├── README.md
-
 └── .gitignore
-
 ---
 
 ## 🚀 Getting Started
@@ -176,4 +178,6 @@ streamlit run app.py
 * Repository Upload Support
 
 ---
+
+##Please refer the screenshots in screenshots folder.
 
