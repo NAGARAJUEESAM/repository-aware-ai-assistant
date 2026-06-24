@@ -171,8 +171,6 @@ streamlit run app.py
 
 ## 📈 Future Enhancements
 
-* Unit Test Generation
-* Architecture Analysis
 * Dependency Graph Visualization
 * Multi-Repository Support
 * Repository Upload Support
